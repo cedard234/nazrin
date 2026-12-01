@@ -36,3 +36,5 @@ __pycache__/
 
 # datasheets
 docs/datasheets/*
+
+*.psd
